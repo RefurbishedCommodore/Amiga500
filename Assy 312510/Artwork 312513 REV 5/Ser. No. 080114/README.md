@@ -104,8 +104,8 @@ Below are some pictures of the machine before refurbishment (click to enlarge).
 The planned refurbishment activities for this Amiga 500 are listed below. The order may vary, and several activities may be carried out in parallel:
 
 - [ ] Refurbish the casing
-- [ ] Refurbish mainboard
-- [ ] Refurbish the keyboard
+- [x] Refurbish mainboard
+- [x] Refurbish the keyboard
 - [ ] Testing and validation
 
 The plan can be updated during the refurbishment process. Sometimes I discover areas that need special attention.
@@ -209,8 +209,6 @@ This mainboard is the Assy 312510/Artwork 312513 Rev 5. This is one of the earli
 
 ## Visual inspection
 
-UPDATE TEXT
-
 The mainboard appears to be in fine condition. I can not see any signs of either damage or repair. There is of course the normal amount of dust laying around on the mainboard, but that is to be expected after so many years. On the backside of the mainboard there are some flux residue where some of the connectors are soldered to the mainboard. There is a small resistor soldered to the backside of the mainboard, but I think this is from factory.
 
 Some of the solder on the front side of the mainboard is a bit dull looking. But I do not think this is due to any leakage. Instead, my guess is that is due to using lead-free solder. I can not see any kind of leakage from capacitors - or bulging capacitors.
@@ -298,6 +296,8 @@ The following five keycaps all have a metal "U" shaped bracket used to stabilise
 - **ENTER** key on the main keyboard
 - Right **SHIFT**
 - **TAB** key
+
+All the keycaps are placed in a box filled with mild soapy water for about 24 hours. This removes most of the grease on the keycaps.
 
 With the keycaps out of the way, it is easy to see that there is quite some corrosion on the metal plate. I will try to remove some of this, but most is likely to stay behind. It is so hard to remove all these spots. And they do not harm the keyboard in any way.
 
