@@ -353,6 +353,11 @@ Two new Hi-Tek key switches are sourced from [AmiBay](https://www.amibay.com/):
     <img src="Images/Keyb_14.jpeg" alt="Description" width="700">
 </p>
 
+With the two new switches soldered back in the the key caps are put back in.
+
+<p align="center">
+    <img src="Images/Keyb_15.jpeg" alt="Description" width="1000">
+</p>
 
 ## Cleaning
 
