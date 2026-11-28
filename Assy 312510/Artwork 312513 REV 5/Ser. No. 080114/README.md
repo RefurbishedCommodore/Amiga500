@@ -289,15 +289,13 @@ All the 96 keycaps are carefully removed with a [keycap puller](https://refurbis
     <img src="Images/Keyb_04.jpeg" alt="Description" width="800">
 </p>
 
-The following five keycaps all have a metal "U" shaped bracket used to stabilise the keycap:
+All the keycaps are placed in a box filled with mild soapy water for about 24 hours. This removes most of the grease on the keycaps. The following five keycaps all have a metal "U" shaped bracket used to stabilise the keycap:
 
 - **ENTER** key on the numpad
 - **0** key on the numpad
 - **ENTER** key on the main keyboard
 - Right **SHIFT**
 - **TAB** key
-
-All the keycaps are placed in a box filled with mild soapy water for about 24 hours. This removes most of the grease on the keycaps.
 
 With the keycaps out of the way, it is easy to see that there is quite some corrosion on the metal plate. I will try to remove some of this, but most is likely to stay behind. It is so hard to remove all these spots. And they do not harm the keyboard in any way.
 
