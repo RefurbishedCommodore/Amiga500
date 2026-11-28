@@ -347,6 +347,13 @@ Also, the "SPACE" key is replaced. This key works, but by closer inspection I ca
     <img src="Images/Keyb_13.jpeg" alt="Description" width="600">
 </p>
 
+Two new Hi-Tek key switches are sourced from [AmiBay](https://www.amibay.com/):
+
+<p align="center">
+    <img src="Images/Keyb_14.jpeg" alt="Description" width="700">
+</p>
+
+
 ## Cleaning
 
 All the keycaps are placed in a box filled with mild soapy water for about 48 hours. This will dissolve most of the grime and dirt.
