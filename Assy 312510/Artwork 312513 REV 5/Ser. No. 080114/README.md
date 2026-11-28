@@ -337,7 +337,15 @@ Even if the "S" key partly work is needs to be replaced. This key is labeled "54
     <img src="Images/Keyb_10.jpeg" alt="Description" width="600">
 </p>
 
-Also, the "SPACE" key is replaced. This key works, but by closer inspection I can see that switch tabs have lost some of their tension.
+Also, the "SPACE" key is replaced. This key works, but by closer inspection I can see that switch tabs have lost some of their tension. This key is labeled "95" on the PCB, and is desoldered without any damage to traces or pads. 
+
+<p align="center">
+    <img src="Images/Keyb_12.jpeg" alt="Description" width="600">
+</p>
+
+<p align="center">
+    <img src="Images/Keyb_13.jpeg" alt="Description" width="600">
+</p>
 
 ## Cleaning
 
