@@ -202,7 +202,6 @@ Notice that to remove the mainboard from the RF-shield all the 12 hex nut bolts 
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
-
 # Mainboard
 
 This mainboard is the Assy 312510/Artwork 312513 Rev 5. This is one of the earlier revisions with the older Fat Agnus and eight RAM chips.
@@ -243,7 +242,6 @@ Below are some pictures of the mainboard before repair and refurbish.
     <img src="Images/Main_02.jpeg" alt="Description" width="1000">
 </p>
 
-
 ## Checking the voltages
 
 It is good practice to measure the voltages - to verify that all voltages are present and within tolerances. Voltages which are not within acceptable tolerances are often a symptom of faults (just like a doctor would check temperature and blood samples).
@@ -260,6 +258,8 @@ As the table below show all voltages are present and ok. Note that this table wi
 | PSU (5V) / VCC | +5 V DC | 5.121 V | TBD V | Pin #14 U33 |
 
 </div>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Keyboard
 
@@ -289,7 +289,7 @@ All the 96 keycaps are carefully removed with a [keycap puller](https://refurbis
     <img src="Images/Keyb_04.jpeg" alt="Description" width="800">
 </p>
 
-All the keycaps are placed in a box filled with mild soapy water for about 24 hours. This removes most of the grease on the keycaps. The following five keycaps all have a metal "U" shaped bracket used to stabilise the keycap:
+The following five keycaps all have a metal "U" shaped bracket used to stabilise the keycap:
 
 - **ENTER** key on the numpad
 - **0** key on the numpad
@@ -351,12 +351,6 @@ Two new Hi-Tek key switches are sourced from [AmiBay](https://www.amibay.com/):
     <img src="Images/Keyb_14.jpeg" alt="Description" width="700">
 </p>
 
-With the two new switches soldered back in the the key caps are put back in.
-
-<p align="center">
-    <img src="Images/Keyb_15.jpeg" alt="Description" width="1000">
-</p>
-
 ## Cleaning
 
 All the keycaps are placed in a box filled with mild soapy water for about 48 hours. This will dissolve most of the grime and dirt.
@@ -364,6 +358,14 @@ All the keycaps are placed in a box filled with mild soapy water for about 48 ho
 <p align="center">
     <img src="Images/Keyb_11.jpeg" alt="Description" width="600">
 </p>
+
+With the two new switches soldered back in, and the key caps cleaned the keyboard is re-assembled.
+
+<p align="center">
+    <img src="Images/Keyb_15.jpeg" alt="Description" width="1000">
+</p>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Casing
 
@@ -392,6 +394,17 @@ After the long bath, the covers are continued cleaning. This time using some iso
 </p>
 
 ## Repairing the screw mounting posts
+
+Several of the screw mounting posts are cracked. This is probably why the screws don´t stick. Repairing these mounting posts are not straightforward, because they are so short. Nevertheless, it is not expected that this Amiga will be opened/closed very frequently. Therefore the repair will be to use special plastic glue on all the mounting posts.
+
+Below are some pictures from one of the posts showing how this is done. This process is repeated for all mounting posts.
+
+<p align="center" float="left">
+    <img src="Images/Case_04.jpeg" alt="Description" width="400">
+    <img src="Images/Case_05.jpeg" alt="Description" width="400">   
+</p>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
 **Footnotes**
