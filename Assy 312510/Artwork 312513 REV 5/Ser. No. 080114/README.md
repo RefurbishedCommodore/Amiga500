@@ -103,10 +103,10 @@ Below are some pictures of the machine before refurbishment (click to enlarge).
 
 The planned refurbishment activities for this Amiga 500 are listed below. The order may vary, and several activities may be carried out in parallel:
 
-- [ ] Refurbish the casing
+- [x] Refurbish the casing
 - [x] Refurbish mainboard
 - [x] Refurbish the keyboard
-- [ ] Testing and validation
+- [x] Testing and validation
 
 The plan can be updated during the refurbishment process. Sometimes I discover areas that need special attention.
 <br>
