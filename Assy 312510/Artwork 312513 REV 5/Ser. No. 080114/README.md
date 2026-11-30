@@ -407,6 +407,30 @@ Below are some pictures from one of the posts showing how this is done. This pro
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
+# Testing
+
+Formal testing with the Amiga Test Kit 1.21 (ATK). This will test most of the basic parts such as memory, floppy drive, video, audio, CIA, mouse, joystick and keyboard.
+
+Below is a gallery from the final testing.
+
+<p align="center" float="left">
+    <img src="Images/Test_02.jpeg" alt="Description" width="200">
+    <img src="Images/Test_01.jpeg" alt="Description" width="200">
+    <img src="Images/Test_03.jpeg" alt="Description" width="200">
+    <img src="Images/Test_04.jpeg" alt="Description" width="200">
+    <img src="Images/Test_05.jpeg" alt="Description" width="200">
+    <img src="Images/Test_06.jpeg" alt="Description" width="200">
+    <img src="Images/Test_07.jpeg" alt="Description" width="200">
+    <img src="Images/Test_09.jpeg" alt="Description" width="200">
+    <img src="Images/Test_10.jpeg" alt="Description" width="200">
+    <img src="Images/Test_11.jpeg" alt="Description" width="200">
+    <img src="Images/Test_12.jpeg" alt="Description" width="200">    
+</p>
+
+
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
 **Footnotes**
 
 [^1]: Phillips pan head (5.5 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.0 mm, Fastener length: 8.0 mm
